@@ -1,0 +1,35 @@
+.states-page {
+    min-height: 100vh;
+}
+
+.page-header {
+    background: var(--gradient-primary);
+    color: white;
+    padding: var(--spacing-2xl) 0;
+    text-align: center;
+}
+
+.page-header h1 {
+    color: white;
+    margin-bottom: var(--spacing-sm);
+}
+
+.page-header p {
+    font-size: 1.2rem;
+    color: rgba(255, 255, 255, 0.95);
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.states-grid {
+    animation: fadeIn 0.6s ease-out;
+}
+
+.error-message {
+    text-align: center;
+    padding: var(--spacing-xl);
+    background: #fee;
+    color: #c00;
+    border-radius: var(--radius-md);
+    font-weight: 500;
+}

@@ -1,0 +1,102 @@
+.state-detail-page {
+    min-height: 100vh;
+}
+
+.state-hero {
+    position: relative;
+    min-height: 350px;
+    background: var(--gradient-primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.state-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at center, transparent 20%, rgba(0, 0, 0, 0.2));
+}
+
+.state-hero-content {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    color: white;
+    padding: var(--spacing-xl);
+}
+
+.state-badge {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(10px);
+    padding: 0.5rem 1.25rem;
+    border-radius: var(--radius-md);
+    font-weight: 500;
+    font-size: 1rem;
+    margin-bottom: var(--spacing-md);
+}
+
+.state-hero h1 {
+    color: white;
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    margin-bottom: var(--spacing-sm);
+    text-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+}
+
+.state-capital {
+    font-size: 1.3rem;
+    color: rgba(255, 255, 255, 0.95);
+}
+
+.state-info-card {
+    background: var(--surface);
+    padding: var(--spacing-xl);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    margin-bottom: var(--spacing-2xl);
+    border-left: 4px solid var(--primary);
+}
+
+.state-info-card h2 {
+    margin-bottom: var(--spacing-md);
+    color: var(--text-primary);
+}
+
+.state-info-card p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: var(--text-secondary);
+}
+
+.dishes-section {
+    margin-bottom: var(--spacing-xl);
+}
+
+.dishes-section h2 {
+    margin-bottom: var(--spacing-lg);
+    text-align: center;
+}
+
+.dishes-grid {
+    animation: fadeIn 0.6s ease-out;
+}
+
+.no-dishes {
+    text-align: center;
+    padding: var(--spacing-xl);
+    color: var(--text-muted);
+    font-style: italic;
+}
+
+.back-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--spacing-xs);
+    margin-top: var(--spacing-lg);
+}
+
+@media (max-width: 768px) {
+    .state-hero {
+        min-height: 300px;
+    }
+}
